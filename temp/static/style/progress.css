@@ -1,0 +1,134 @@
+/* Academic Progress Dashboard Styles */
+/* متناسق مع ستايل المشروع الحالي */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.hero-compact {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.hero-compact h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.hero-compact h1 span {
+  color: #3498db;
+}
+
+.hero-compact .subtitle {
+  font-size: 1.2rem;
+  color: #7f8c8d;
+}
+
+.progress-dashboard {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 20px 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.progress-card {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.progress-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+}
+
+.progress-row:last-child {
+  border-bottom: none;
+}
+
+.progress-label {
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 16px;
+}
+
+.progress-value {
+  font-weight: 700;
+  color: #34495e;
+  font-size: 16px;
+}
+
+.status-good {
+  color: #27ae60;
+}
+
+.status-warning {
+  color: #f39c12;
+}
+
+.status-danger {
+  color: #e74c3c;
+}
+
+/* أزرار متناسقة مع المشروع */
+.action.analyze {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 20px auto;
+  display: block;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.action.analyze:hover {
+  background: #2980b9;
+}
+
+/* روابط العودة */
+.back-home {
+  background: #95a5a6;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  margin: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.back-home:hover {
+  background: #7f8c8d;
+}
+
+/* Footer متناسق */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #7f8c8d;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+/* Header متناسق */
+header {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.logo img {
+  height: 60px;
+  margin-bottom: 10px;
+}

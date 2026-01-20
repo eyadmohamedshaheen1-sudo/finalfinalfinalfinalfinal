@@ -1,0 +1,239 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #0f172a;
+  color: #fff;
+  display: flex;
+  height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 250px;
+  background-color: #0b1623;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1rem;
+  border-right: 1px solid #1e293b;
+}
+
+.sidebar .logo img {
+  height: 60px;
+  margin-bottom: 2rem;
+}
+
+.nav-item {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: #e2e8f0;
+  transition: 0.3s;
+}
+
+.nav-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ===== MAIN CHAT AREA ===== */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: #0f172a;
+}
+
+/* ===== HEADER ===== */
+.chat-header {
+  background-color: #1e293b;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid #334155;
+}
+
+.chat-header h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.chat-header .status {
+  color: #10b981;
+  font-size: 0.8rem;
+}
+
+/* ===== CHAT MESSAGES ===== */
+.chat-messages {
+  flex: 1;
+  padding: 1.2rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: #0f172a;
+}
+
+.message {
+  max-width: 70%;
+  padding: 0.9rem 1rem;
+  border-radius: 16px;
+  line-height: 1.5;
+  position: relative;
+  word-wrap: break-word;
+  font-size: 0.95rem;
+}
+
+.message.received {
+  background-color: #1e293b;
+  align-self: flex-start;
+  border-bottom-left-radius: 5px;
+}
+
+.message.sent {
+  background-color: #1e40af;
+  align-self: flex-end;
+  border-bottom-right-radius: 5px;
+}
+
+.message-time {
+  font-size: 0.7rem;
+  color: #94a3b8;
+  text-align: right;
+  margin-top: 0.4rem;
+}
+
+/* ===== INPUT AREA ===== */
+.chat-input {
+  padding: 1rem;
+  border-top: 1px solid #334155;
+  display: flex;
+  gap: 0.5rem;
+  background-color: #1e293b;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 0.8rem 1.2rem;
+  border: 1px solid #475569;
+  border-radius: 50px;
+  background-color: #0f172a;
+  color: #fff;
+  outline: none;
+}
+
+.chat-input button {
+  background-color: #f97316;
+  color: #fff;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.chat-input button:hover {
+  background-color: #fb923c;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 250px; /* نفس عرض الـ sidebar */
+  text-align: left;
+  padding: 0.8rem 1rem;
+  background-color: #0b1623;
+  color: #94a3b8;
+  font-size: 0.85rem;
+  border-top: 1px solid #1e293b;
+}
+
+/* ===== GPA TOOL BAR ===== */
+.chat-tool {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #334155;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  height: 28px; /* ارتفاع صغير */
+  width: fit-content; /* العرض حسب المحتوى فقط */
+  margin: 8px 0 0 1rem; /* يظهر فوق الـ input */
+  gap: 8px;
+}
+
+.chat-tool button {
+  background: none;
+  border: none;
+  color: #f97316;
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 0;
+  margin-left: 4px;
+}
+
+
+/* ===== ADD TOOL BUTTON ===== */
+.tool-container {
+  position: relative;
+}
+
+#addToolBtn {
+  background-color: #f97316;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#addToolBtn:hover {
+  background-color: #fb923c;
+}
+
+/* ===== TOOL MENU (dropdown) ===== */
+.tool-menu {
+  display: none;
+  position: absolute;
+  bottom: 55px;
+  left: 0;
+  background-color: #1e293b;
+  border: 1px solid #475569;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  z-index: 10;
+}
+
+.tool-option {
+  padding: 10px 15px;
+  color: #e2e8f0;
+  cursor: pointer;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+.tool-option:hover {
+  background-color: #334155;
+  color: #f97316;
+}
+

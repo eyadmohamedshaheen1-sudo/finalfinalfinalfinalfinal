@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Choose Resolution</title>
+  
+  <!-- CSS - مسار ثابت من /static -->
+  <link rel="stylesheet" href="/static/style/choose.css" />
+</head>
+<body>
+  <!-- زرار العودة للصفحة الرئيسية -->
+  <button id="back-home-btn" class="back-home" onclick="window.location.href='/'">Back to Home</button>
+
+  <header>
+    <div class="logo">
+      <!-- الصورة من static/image -->
+      <img src="/static/image/new-logo.png" alt="Delta University Logo" />
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-compact">
+      <h1>Choose your <span>Courses</span></h1>
+      <p class="subtitle">Select your courses and specialization</p>
+    </section>
+
+    <!-- GPA Button -->
+    <div class="gpa-top-container">
+      <button id="gpa-btn">GPA</button>
+      <div id="gpa-popup" class="gpa-popup hidden">
+        <h2>Your GPA</h2>
+        <input 
+          type="number" 
+          id="gpa-input" 
+          step="0.01" 
+          min="0" 
+          max="4" 
+          placeholder="" 
+        />
+        <button id="save-gpa-btn" class="gpa-save">Save</button>
+        <p id="gpa-display" class="gpa-display"></p>
+      </div>
+    </div>
+
+    <!-- Level 1 -->
+    <div class="level-block collapsible">
+      <h2 class="level-header">Level 1</h2>
+      <div class="level-content">
+        <h3 class="semester-title">Semester 1</h3>
+        <div class="courses-grid" id="lvl1-sem1"></div>
+
+        <h3 class="semester-title">Semester 2</h3>
+        <div class="courses-grid" id="lvl1-sem2"></div>
+      </div>
+    </div>
+
+    <!-- Level 2 -->
+    <div class="level-block collapsible">
+      <h2 class="level-header">Level 2</h2>
+      <div class="level-content">
+        <h3 class="semester-title">Semester 1</h3>
+        <div class="courses-grid" id="lvl2-sem1"></div>
+
+        <h3 class="semester-title">Semester 2</h3>
+        <div class="courses-grid" id="lvl2-sem2"></div>
+      </div>
+    </div>
+
+    <!-- Choose Specialization -->
+    <div class="spec-section" id="spec-section">
+      <button id="choose-spec-btn" class="choose-btn">Choose Specialization</button>
+      <div id="spec-options" class="spec-options hidden">
+        <button data-spec="AI">AI - Artificial Intelligence</button>
+        <button data-spec="CS">CS - Computer security</button>
+        <button data-spec="BIO">BIO - Bioinformatics</button>
+      </div>
+    </div>
+
+    <!-- Level 3 + 4 (specializations) -->
+    <div id="spec-levels" class="hidden">
+      <div class="level-block collapsible">
+        <h2 class="level-header">Level 3</h2>
+        <div class="level-content">
+          <h3 class="semester-title">Semester 1</h3>
+          <div class="courses-grid" id="lvl3-sem1"></div>
+
+          <h3 class="semester-title">Semester 2</h3>
+          <div class="courses-grid" id="lvl3-sem2"></div>
+        </div>
+      </div>
+
+      <div class="level-block collapsible">
+        <h2 class="level-header">Level 4</h2>
+        <div class="level-content">
+          <h3 class="semester-title">Semester 1</h3>
+          <div class="courses-grid" id="lvl4-sem1"></div>
+
+          <h3 class="semester-title">Semester 2</h3>
+          <div class="courses-grid" id="lvl4-sem2"></div>
+        </div>
+      </div>
+    </div>
+<div class="actions">
+  <button id="analyze-btn" class="action analyze">Analyze</button>
+  <button id="save-btn" class="action save">Save</button>
+  <button id="progress-btn" class="action" onclick="window.location.href='/progress'">View Progress</button>
+  <button id="electives-btn" class="action" onclick="window.location.href='/electives'">Electives</button>
+
+</div>
+
+    <!--جدول المواد المقترحة -ل -->
+    <div id="recommendation-results" style="display: none; margin-top: 30px; background: white; padding: 24px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); animation: fadeIn 0.4s;">
+      <h3 style="margin-top: 0; color: #1a202c; font-weight: 700; font-size: 20px; letter-spacing: -0.4px;">
+        Recommended Courses
+      </h3>
+      <div id="recommendation-content"></div>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Academic Guide. All Rights Reserved.
+  </footer>
+
+  <!-- JS - مسار ثابت -->
+  <script src="/static/scripts/choose.js"></script>
+</body>
+</html>

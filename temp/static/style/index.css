@@ -1,0 +1,262 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0d1b2a;
+  color: #cbd5e1;
+}
+
+/* ===== HEADER ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 3rem;
+  background-color: rgba(13, 27, 42, 0.9);
+}
+
+.logo img {
+  height: 55px;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.login-btn,
+.signup-btn {
+  border: none;
+  border-radius: 25px;
+  padding: 0.5rem 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-btn {
+  background: none;
+  color: #fff;
+}
+
+.login-btn:hover {
+  color: #ffb366;
+}
+
+.signup-btn {
+  background-color: #f97316;
+  color: #fff;
+  box-shadow: 0 0 15px rgba(249, 115, 22, 0.6);
+}
+
+.signup-btn:hover {
+  background-color: #ff8c1a;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  text-align: center;
+  padding: 6rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-image: url("../image/logo.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(13, 27, 42, 0.6);
+  z-index: 0;
+}
+
+.hero h1,
+.hero p,
+.hero .btn-group,
+.hero .about-link {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  color: #e2e8f0;
+  margin-bottom: 1rem;
+  font-weight: 800;
+}
+
+.hero h1 span {
+  color: #f97316;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #e2e8f0;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+
+/* ===== BUTTON GROUP ===== */
+.btn-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.chat-btn,
+.resolution-btn {
+  padding: 1rem 2.2rem;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.chat-btn {
+  background: #1e3a8a;
+  color: #ffffff;
+}
+
+.chat-btn:hover {
+  transform: scale(1.05);
+  background: #1e40af;
+}
+
+.resolution-btn {
+  background: #0ea5e9;
+  color: #ffffff;
+}
+
+.resolution-btn:hover {
+  transform: scale(1.05);
+  background: #0284c7;
+}
+
+.about-link {
+  margin-top: 1.5rem;
+  color: #f97316;
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: 0.3s;
+}
+
+.about-link:hover {
+  text-decoration: underline;
+}
+
+/* ===== MISSION SECTION ===== */
+.mission {
+  position: relative;
+  background-color: #0b1625;
+  text-align: center;
+  padding: 9rem 2rem;
+  overflow: hidden;
+}
+
+.mission::before,
+.mission::after {
+  content: "";
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #f97316, transparent);
+  width: 0;
+  transition: width 1.2s ease-out;
+}
+
+.mission::before {
+  top: 15%;
+}
+
+.mission::after {
+  bottom: 15%;
+}
+
+.mission.visible::before,
+.mission.visible::after {
+  width: 80%;
+}
+
+.mission-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1.2s ease-out;
+}
+
+.mission.visible .mission-content {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mission-content h3 {
+  color: #0284c7;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+
+.mission-content h2 {
+  color: #e2e8f0;
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.mission-content p {
+  color: #94a3b8;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 1.2rem;
+  background-color: #0a1523;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .mission::before,
+  .mission::after {
+    display: none;
+  }
+}

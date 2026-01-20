@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Personal Academic Guide</title>
+
+  <!-- CSS - Fixed path using Flask url_for -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style/index.css') }}" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <!-- Logo image from static/image -->
+      <img src="{{ url_for('static', filename='image/new-logo.png') }}" alt="Delta University Logo" />
+    </div>
+    <nav>
+      <button class="login-btn">Log In</button>
+      <button class="signup-btn">Sign Up</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Your Personal <span>Academic</span> Guide</h1>
+    <p>
+      This website provides an AI chatbot for academic guidance, helping students connect with academic advisors easily.
+    </p>
+    
+    <div class="btn-group">
+      <button class="chat-btn">Chat with ai guide</button>
+      <button class="resolution-btn">Choose your courses</button>
+    </div>
+
+    <a href="#mission" class="about-link">About Us</a>
+  </section>
+
+  <section id="mission" class="mission">
+    <div class="mission-content">
+      <h3>Our Mission</h3>
+      <h2>Empowering Your Academic Journey</h2>
+      <p>
+        Our Academic Guide Chatbot helps students find academic information,
+        connect with advisors, and receive personalized study guidance.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Academic Guide. All Rights Reserved.
+  </footer>
+
+  <!-- JavaScript - Fixed path using Flask url_for -->
+  <script src="{{ url_for('static', filename='scripts/index.js') }}"></script>
+</body>
+</html>

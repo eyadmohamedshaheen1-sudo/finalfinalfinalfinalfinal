@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: rgb(10 25 47 / 1);
+  color: #e2e8f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+  position: relative;
+}
+
+/* Main container */
+.login-container {
+  background-color: rgba(15, 26, 46, 0.9);
+  padding: 2.5rem;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+/* University logo */
+.logo img {
+  height: 65px;
+  display: block;
+  margin: 0 auto 1rem;
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.2));
+}
+
+/* Headings */
+h2 {
+  font-size: 1.8rem;
+  color: #ffffff;
+  margin-bottom: 0.4rem;
+}
+
+p {
+  color: #94a3b8;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+/* Input fields */
+.input-group {
+  text-align: left;
+  margin-bottom: 1.3rem;
+}
+
+label {
+  display: block;
+  color: #cbd5e1;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #2a3648;
+  border-radius: 8px;
+  background-color: #1a2530;
+  color: white;
+  font-size: 0.95rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: #f97316;
+  box-shadow: 0 0 5px rgba(249, 115, 22, 0.5);
+}
+
+/* Regular login button */
+.submit-btn {
+  background-color: #f97316;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 10px;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-top: 0.5rem;
+}
+
+.submit-btn:hover {
+  background-color: #ff8c1a;
+  transform: scale(1.03);
+}
+
+/* Toggle link */
+.toggle-link {
+  margin-top: 1.5rem;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+.toggle-link a {
+  color: #f97316;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.toggle-link a:hover {
+  text-decoration: underline;
+}
+
+/* Back arrow */
+.back-arrow {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  font-size: 1.6rem;
+  color: #f97316;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-arrow:hover {
+  transform: translateX(-5px);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-container {
+    padding: 2rem 1.5rem;
+    max-width: 90%;
+  }
+}

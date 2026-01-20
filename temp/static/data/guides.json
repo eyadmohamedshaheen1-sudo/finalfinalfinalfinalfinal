@@ -1,0 +1,510 @@
+{
+  "login": {
+    "category": "dulms",
+    "keywords": ["login", "sign in", "dulms portal", "access account", "student login","log in"],
+    "answer": [
+      "Go to the DULMS university website.",
+      "Enter your Student ID as the username.",
+      "Enter your National ID number as the password.",
+      "Click the Login button to access your dashboard."
+    ]
+  },
+  "quiz": {
+    "category": "dulms",
+    "keywords": ["quiz","test", "e-learning quiz", "online quiz"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'E-Learning' from the menu.",
+      "Click on 'Quizzes'.",
+      "Select the course that contains the quiz.",
+      "Open the quiz to start it."
+    ]
+  },
+  "assignment": {
+    "category": "dulms",
+    "keywords": ["assignment", "submit assignment", "upload work", "e-learning assignment", "upload assignment","homework"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'E-Learning' from the menu.",
+      "Click on 'Assignments'.",
+      "Choose the course you want to submit the assignment for.",
+      "Open the assignment and click 'Select File'.",
+      "Choose your file and then click 'Upload'."
+    ]
+  },
+  "online_lecture": {
+    "category": "dulms",
+    "keywords": ["online lecture", "live class", "meeting", "virtual class", "join lecture"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'E-Learning' from the menu.",
+      "Click on 'Meetings'.",
+      "Select the course that has the lecture.",
+      "Click 'Join' to attend the lecture."
+    ]
+  },
+  "download_material": {
+    "category": "dulms",
+    "keywords": ["material", "download files", "course material", "lecture files", "study material","resources"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'E-Learning' from the menu.",
+      "Click on 'Files & Materials'.",
+      "Choose the course you want.",
+      "Click on the lecture file to download it."
+    ]
+  },
+  "question_bank": {
+    "category": "dulms",
+    "keywords": ["question bank", "exam questions", "question list", "e-learning questions"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'E-Learning' from the menu.",
+      "Click on 'Question Bank'.",
+      "Choose the course from the dropdown.",
+      "Click 'Search' to view the questions."
+    ]
+  },
+  "accommodation_booking": {
+    "category": "dulms",
+    "keywords": ["accommodation", "reserve dorm", "hostel booking", "room reservation", "university accommodation","room"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Hotel Reservation' from the menu.",
+      "Click on 'Reserve Room'.",
+      "Choose the room that suits you from the available list."
+    ]
+  },
+  "course_registration": {
+    "category": "dulms",
+    "keywords": ["course registration", "register courses", "academic registration", "course enrolment"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Academic Reg.' from the menu.",
+      "Click on 'Course Reg.'.",
+      "Select the courses you want to register.",
+      "Choose the preferred Group and Subgroup.",
+      "Click 'Save' to confirm your registration."
+    ]
+  },
+  "study_schedule": {
+    "category": "dulms",
+    "keywords": ["study schedule", "timetable", "class schedule", "lecture times", "weekly schedule"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Academic Reg.' from the menu.",
+      "Click on 'Studying Schedule'.",
+      "Your timetable will be displayed showing all lectures and sections."
+    ]
+  },
+  "lecture_absence": {
+    "category": "dulms",
+    "keywords": ["absence", "missed lectures", "attendance record", "lecture absence", "attendance check"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Semester Works' from the menu.",
+      "Click on 'Lectures Absence'.",
+      "Select the course to see your absences."
+    ]
+  },
+  "absence_warning": {
+    "category": "dulms",
+    "keywords": ["absence warning", "attendance warning", "missed lectures alert", "warning notice"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Semester Works' from the menu.",
+      "Click on 'Absence Warnings'.",
+      "Any warnings will appear in the list."
+    ]
+  },
+  "exam_schedule": {
+    "category": "dulms",
+    "keywords": ["exam schedule", "exam timetable", "exam dates", "examination schedule","exam plan"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Exams & Grades' from the menu.",
+      "Click on 'Exam Schedule'.",
+      "Your exam timetable will be displayed."
+    ]
+  },
+  "final_result": {
+    "category": "dulms",
+    "keywords": ["final result", "semester grades", "exam results", "grades", "final scores"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Exams & Grades' from the menu.",
+      "Click on 'Final Result'.",
+      "Your semester or final grades will be displayed."
+    ]
+  },
+  "grades_book": {
+    "category": "dulms",
+    "keywords": ["grades book", "quiz grades", "assignment grades", "overall grades", "marks overview"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Exams & Grades' from the menu.",
+      "Click on 'Grades Book'.",
+      "Your quiz and assignment grades will be displayed."
+    ]
+  },
+  "payment_permission": {
+    "category": "dulms",
+    "keywords": ["payment permission", "financial permission", "add payment", "fee approval"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Financial' from the menu.",
+      "Click on 'Payment Permissions'.",
+      "Click 'Add Permission' at the top.",
+      "Select the type of payment and fill in the required information.",
+      "Click 'Submit'."
+    ]
+  },
+  "account_balance": {
+    "category": "dulms",
+    "keywords": ["account balance", "balance", "financial info", "funds", "account status"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Financial' from the menu.",
+      "Click on 'Balance'.",
+      "Your financial information and account balance will be displayed."
+    ]
+  },
+  "balance_statement": {
+    "category": "dulms",
+    "keywords": ["balance statement", "account statement", "financial statement", "transaction details"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Financial' from the menu.",
+      "Click on 'Balance Statement'.",
+      "Your account statement will be displayed."
+    ]
+  },
+  "program_chart": {
+    "category": "dulms",
+    "keywords": ["program chart", "college program", "study chart", "course list", "curriculum overview"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Study History' from the menu.",
+      "Click on 'Program Chart'.",
+      "A page will appear showing a list of all courses in your college."
+    ]
+  },
+  "course_history": {
+    "category": "dulms",
+    "keywords": ["course history", "study history", "course timeline", "completed courses", "timeline"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Study History' from the menu.",
+      "Click on 'Course History'.",
+      "A page will appear showing your courses timeline."
+    ]
+  },
+  "gpa_progress": {
+    "category": "dulms",
+    "keywords": ["gpa progress", "cgpa","CGPA", "academic progress", "grades progress", "cgpa timeline"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Study History' from the menu.",
+      "Click on 'GPA Progress'.",
+      "A page will appear showing your CGPA progress over the years."
+    ]
+  },
+  "activities_registration": {
+    "category": "dulms",
+    "keywords": ["activities registration", "student activities", "register activities", "clubs registration", "student clubs"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Stud. Activities' from the menu.",
+      "Click on 'Activities Registration'.",
+      "Fill the Student Activities Subscription Form to register for your chosen activity."
+    ]
+  },
+  "trips_reservations": {
+    "category": "dulms",
+    "keywords": ["trips reservations", "student trips", "available trips", "activities trips", "field trips","trip"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Stud. Activities' from the menu.",
+      "Click on 'Trips Reservations'.",
+      "A page will appear showing all available trips."
+    ]
+  },
+  "sports_reservations": {
+    "category": "dulms",
+    "keywords": ["sports reservations", "sports activities", "reserve sports", "student sports", "athletics reservation"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Stud. Activities' from the menu.",
+      "Click on 'Sports Reservations'.",
+      "A page will appear showing all sports reservations."
+    ]
+  },
+  "graduation_party_tickets": {
+    "category": "dulms",
+    "keywords": ["graduation party tickets", "party tickets", "student events", "graduation event", "tickets"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Stud. Activities' from the menu.",
+      "Click on 'Graduation Party Tickets'.",
+      "A page will appear showing all available tickets."
+    ]
+  },
+  "placement_list": {
+    "category": "dulms",
+    "keywords": ["placement list", "internship", "training place", "student placement", "placements"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Placements' from the menu.",
+      "Click on 'Placement List'.",
+      "A page will appear showing your training place details."
+    ]
+  },
+  "questionnaires": {
+    "category": "dulms",
+    "keywords": ["questionnaires", "feedback forms", "survey forms", "forms", "evaluation forms"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Questionnaires' from the menu.",
+      "Click on 'Questionnaires'.",
+      "A page will appear showing all available questionnaires."
+    ]
+  },
+  "survey": {
+    "category": "dulms",
+    "keywords": ["survey", "feedback survey", "course survey", "student survey", "evaluation survey"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Questionnaires' from the menu.",
+      "Click on 'Survey'.",
+      "A page will appear showing all available surveys."
+    ]
+  },
+  "events_calendar": {
+    "category": "dulms",
+    "keywords": ["events calendar", "university events", "calendar", "upcoming events", "academic events"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Surveys & Announce.' from the menu.",
+      "Click on 'Events Calendar'.",
+      "A page will appear showing all upcoming university events."
+    ]
+  },
+  "announcements": {
+    "category": "dulms",
+    "keywords": ["announcements", "news", "updates", "university announcements", "notifications"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Surveys & Announce.' from the menu.",
+      "Click on 'Announcements'.",
+      "A page will appear showing all university announcements."
+    ]
+  },
+  "messages": {
+    "category": "dulms",
+    "keywords": ["messages", "contact instructor", "send message", "communication", "instructor messages"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Surveys & Announce.' from the menu.",
+      "Click on 'Messages'.",
+      "A page will appear containing all instructors or TAs you are enrolled with. You can send them messages from there."
+    ]
+  },
+  "notifications": {
+    "category": "dulms",
+    "keywords": ["notifications", "alerts", "updates", "reminders", "system messages"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Surveys & Announce.' from the menu.",
+      "Click on 'Notification'.",
+      "A page will appear showing all system notifications such as assignments, quizzes, or instructor updates."
+    ]
+  },
+  "military_service": {
+    "category": "dulms",
+    "keywords": ["military service", "army service", "training", "military training", "service details"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Military Service' from the menu.",
+      "Click on 'Military Service'.",
+      "A page will appear showing available military training details."
+    ]
+  },
+  "certificates_request": {
+    "category": "dulms",
+    "keywords": ["certificate request", "graduation certificate", "documents request", "request certificate", "certificates"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Documents Requests' from the menu.",
+      "Click on 'Certificates Request'.",
+      "A page will appear where you can request the graduation certificate (if you have already graduated)."
+    ]
+  },
+  "request_new_document": {
+    "category": "dulms",
+    "keywords": ["request new document", "certificate of enrollment", "grades statement", "good conduct certificate", "documents requests"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Documents Requests' from the menu.",
+      "Click on 'Request A New Document'.",
+      "A page will appear where you can request documents such as Certificate of Enrollment, Grades Statement, Administrative Case Statement, Certificates of Good Conduct, and General Statement."
+    ]
+  },
+  "documents_requests_history": {
+    "category": "dulms",
+    "keywords": ["documents requests history", "request history", "track document request", "previous requests", "documents requests"],
+    "answer": [
+      "Click on the three dots menu on the left side.",
+      "Select 'Documents Requests' from the menu.",
+      "Click on 'Documents Requests History'.",
+      "A page will appear showing your request history."
+    ]
+  },
+  "academic_warning_and_dismissal": {
+  "category": "university_regulations",
+  "keywords": ["academic warning", "dismissal", "low GPA", "academic probation", "failing student", "warning", "termination"],
+  "answer": [
+    "If a student's cumulative GPA drops below 2.00 in any semester, an academic warning is issued.",
+    "The student must raise their GPA to at least 2.00 to continue studying.",
+    "A student will be dismissed if:",
+    "1. Their GPA remains below 2.00 for six consecutive main semesters. (The faculty may grant a final two-semester chance if the student has completed at least 75% of graduation credits.)",
+    "2. They stop studying without an accepted excuse for four consecutive or six non-consecutive semesters.",
+    "3. They have a GPA below 1.00 for four consecutive semesters.",
+    "4. They have a GPA below 1.70 for six non-consecutive semesters.",
+    "5. They exceed the maximum study period (8 years) without graduating.",
+    "Academic warnings are announced publicly within the college."
+  ]
+},
+"honors_degree": {
+  "category": "university_regulations",
+  "keywords": ["honors", "honor degree", "graduation honors", "excellent student", "graduation rank"],
+  "answer": [
+    "A student is awarded an Honors Degree upon graduation if their cumulative GPA is 3.30 or higher.",
+    "The student must not have failed any course during their study period.",
+    "This rule also applies to transferred students from other colleges."
+  ]
+},
+"study_system": {
+  "category": "university_regulations",
+  "keywords": ["study system", "credit hours", "bachelor requirements", "academic levels", "course load","curriculum"],
+  "answer": [
+    "The study system in the Faculty is based on the credit hours system.",
+    "The academic year consists of two main semesters, with a possible summer semester if needed.",
+    "One credit hour represents the unit of measurement for course weight.",
+    "To obtain a Bachelor's degree, a student must successfully complete 142 credit hours over approximately 8 semesters (4 study levels).",
+    "The first and second levels are common for all specializations, while specialization begins from the third level based on departmental conditions approved by the Faculty and University Councils.",
+    "The study language is English, and the Faculty ensures students meet the required English proficiency level."
+  ]
+},
+"credit_hours_explained": {
+  "category": "university_regulations",
+  "keywords": ["credit hours", "credit system", "how credits work", "study load", "GPA calculation", "course weight", "understanding credits"],
+  "answer": [
+    "What is the credit hours system? The credit hours system is a way to determine the value of each course based on the effort and time a student needs.",
+    "Each course has a certain number of credit hours, and each credit hour roughly reflects the actual study hours per week.",
+    "Meaning of one credit hour: 1 lecture hour or 2-3 hours of lab/practical work per week.",
+    "For example, a 3-credit course could mean: 3 lecture hours per week OR 1 lecture hour + 4 lab hours per week.",
+    "How is the GPA calculated? Each course has credit hours and a grade (e.g., A, B, C).",
+    "GPA = sum(course credit hours × grade points) ÷ total credit hours",
+    "Advantages of the system: Gives flexibility to take more or fewer courses based on your capacity.",
+    "Measures the total student effort, not just the number of courses.",
+    "Links theoretical study and practical work fairly."
+  ]
+},
+"academic_terms": {
+  "category": "university_regulations",
+  "keywords": ["academic calendar", "semester schedule", "term duration", "study periods", "university semester", "course dates"],
+  "answer": [
+    "The academic year is divided into three semesters:",
+    "1. Fall Semester: starts in early February and lasts at least 15 weeks.",
+    "2. Spring Semester: starts in early February and lasts at least 15 weeks.",
+    "3. Summer Semester: starts in late June and lasts at least 7 weeks."
+  ]
+},
+"faculty_departments": {
+  "category": "university_regulations",
+  "keywords": ["college departments", "faculty divisions", "academic sections", "departments list", "which departments", "study programs", "faculty structure"],
+  "answer": [
+    "The Faculty consists of the following departments:",
+    "1. Department of Artificial Intelligence – courses start with CSC and AI.",
+    "2. Department of Bioinformatics – courses start with BIO.",
+    "3. Department of Data Security (Cybersecurity) – courses start with SEC."
+  ]
+},
+"level_progression": {
+  "category": "university_regulations",
+  "keywords": ["study levels progression", "academic level transition", "level advancement", "credit hours milestones", "moving between levels", "study stage requirements", "how to advance levels"],
+  "answer": [
+    "Students start at Level 1 upon enrollment and remain there until completing 30 credit hours.",
+    "Move from Level 1 to Level 2 after completing 30 credit hours.",
+    "Move from Level 2 to Level 3 after completing 65 credit hours.",
+    "Move from Level 3 to Level 4 after completing 100 credit hours.",
+    "Students graduate after completing 142 credit hours, including 10 hours for practical and applied projects plus the two graduation projects."
+  ]
+},
+"tuition_fees": {
+  "category": "university_regulations",
+  "keywords": ["tuition fees", "credit hour cost", "study fees", "semester charges", "additional fees", "summer semester fees", "maximum credit hours payment"],
+  "answer": [
+    "Tuition fees per credit hour are determined by the University Board of Trustees and may be higher for new students according to regulations.",
+    "The Faculty Council may impose a fixed additional fee per semester for extra services.",
+    "For each main semester (Fall & Spring), fees are calculated up to a maximum of 19 credit hours. Any credit hours above 18 will be charged separately.",
+    "For the Summer Semester, tuition fees depend on the number of registered credit hours, with a maximum limit specified."
+  ]
+},
+"academic_registration": {
+  "category": "university_regulations",
+  "keywords": ["academic registration", "course enrollment rules", "credit hour limits", "registration requirements", "registration deadlines", "registration conditions", "pre-requisite courses", "auditing courses", "study interruption", "leave of absence"],
+  "answer": [
+    "Students register for courses after consulting their academic advisor and within the specified registration dates. Registration is only final after paying the tuition fees.",
+    "Students with a cumulative GPA between 2.00 and 2.99 can register up to 18 credit hours per semester, with a maximum of 7 courses.",
+    "Students with a cumulative GPA of 3.00 or higher can register up to 21 credit hours per semester, depending on course availability and their graduation plan.",
+    "For the Summer Semester, students can register up to 6 credit hours, extendable to 9 credit hours with College and University Council approval.",
+    "Students with a GPA below 2.00 are placed under academic warning and the maximum allowed credit hours are reduced to 12.",
+    "Late registration is possible if space is available, with additional late registration fees applied within the add/drop period.",
+    "Students cannot register for a course before completing its prerequisite courses.",
+    "Students may register as auditors in some courses for a fee set by the university, if space is available, after regular students have registered.",
+    "If a student does not register for any main semester, they are considered interrupted and must pay an interruption fee equal to the tuition of that semester.",
+    "Students have the right to suspend their enrollment for up to four main semesters (consecutive or non-consecutive), provided they are not registered in that semester and submit a request to the Dean of Student Affairs with valid justification before the end of the fourth week of the semester. Otherwise, they are considered interrupted and must pay the suspension fee set by the university."
+  ]
+},
+"course_add_drop_withdrawal": {
+  "category": "university_regulations",
+  "keywords": ["course add drop", "course withdrawal", "W grade", "refund policy", "course change", "repeat course", "medical withdrawal", "emergency withdrawal", "incomplete grade"],
+  "answer": [
+    "Course Change: replace a registered course with another.",
+    "Course Drop: remove a registered course.",
+    "Withdrawal (W): not completing a registered course, W grade recorded.",
+    "Add/Drop Period: courses can be modified within 2 weeks of semester start (Fall & Spring), not applicable to Summer Semester.",
+    "Refunds: fees are refunded if course registration is cancelled within 2 weeks (Fall & Spring) or 3 days (Summer).",
+    "Withdrawal Deadline: students may withdraw from a course within 8 weeks (Fall & Spring) or 4 weeks (Summer), minimum 12 registered credit hours, W grade recorded.",
+    "Repeating Courses: students must retake courses withdrawn or failed in a later semester, paying the required fees. The last grade is recorded in the student card.",
+    "Medical/Emergency Excuses: medical emergency requires request with official certificate before the exam for W or incomplete grade. Force majeure requires request within 2 days of the event, the council decides W or incomplete (I), with final exam retake allowed within one week of next semester start."
+  ]
+},
+"student_assessment": {
+  "category": "university_regulations",
+  "keywords": ["student assessment", "grading system", "course grades", "GPA calculation", "CGPA", "attendance requirement", "grade improvement", "course retake", "academic warning"],
+  "answer": [
+    "Each course grade is distributed between coursework (assignments, practical, oral, midterm) and final written exam.",
+    "Midterm Exam: minimum 20 points from total course points, except special courses like graduation project, summer training, discussions, research, or university-specific courses.",
+    "Final Exam: minimum 140 points from total course points (same exceptions as above).",
+    "Attendance Requirement: minimum 75% attendance required to sit for the final exam.",
+    "Failing a Course: student fails if total course grade < 60 or absent from the final exam without accepted excuse. If barred from exam or temporarily dismissed, grade is FF (0 points).",
+    "Passing Requirement: minimum 60 overall and minimum 130 from final exam.",
+    "Grade Improvement: students may retake passed courses to improve GPA; the latest grade counts, with academic advisor and department council approval if required for graduation or lifting academic warning.",
+    "GPA Calculation (CGPA): sum of (course grade × credit hours) divided by total registered credit hours after completing graduation requirements."
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+}

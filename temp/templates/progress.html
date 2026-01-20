@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academic Progress | Guide</title>
+  
+  <!-- CSS - نفس ستايل المشروع -->
+  <link rel="stylesheet" href="/static/style/progress.css" />
+</head>
+<body>
+  <!-- زرار العودة للصفحة الرئيسية -->
+  <button id="back-home-btn" class="back-home" onclick="window.location.href='/choose-resolution'">Back to Selection</button>
+
+  <header>
+    <div class="logo">
+      <!-- الصورة من static/image -->
+      <img src="/static/image/new-logo.png" alt="Delta University Logo" />
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-compact">
+      <h1>Your <span>Academic Progress</span></h1>
+      <p class="subtitle">Track your journey toward graduation</p>
+    </section>
+
+    <!-- Academic Progress Dashboard -->
+    <div class="progress-dashboard">
+      <div class="progress-card">
+        <div class="progress-row">
+          <span class="progress-label">Completed Courses:</span>
+          <span id="completed-count" class="progress-value">0</span>
+        </div>
+        
+        <div class="progress-row">
+          <span class="progress-label">Credit Hours:</span>
+          <span id="credit-hours" class="progress-value">0</span>
+        </div>
+        
+        <div class="progress-row">
+          <span class="progress-label">Current Level:</span>
+          <span id="current-level" class="progress-value">Level 1 - Semester 1</span>
+        </div>
+        
+        <div class="progress-row">
+          <span class="progress-label">GPA:</span>
+          <span id="gpa-value" class="progress-value">-</span>
+        </div>
+        
+        <div class="progress-row">
+          <span class="progress-label">Next Goal:</span>
+          <span id="next-goal" class="progress-value">Complete Level 1 Semester 1</span>
+        </div>
+        
+        <div class="progress-row">
+          <span class="progress-label">Status:</span>
+          <span id="on-track" class="progress-value status-good">On Track</span>
+        </div>
+      </div>
+      
+      <button id="refresh-btn" class="action analyze">Refresh Progress</button>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Academic Guide. All Rights Reserved.
+  </footer>
+
+  <!-- JS - نفس نظام المشروع -->
+  <script src="/static/scripts/progress.js"></script>
+</body>
+</html>

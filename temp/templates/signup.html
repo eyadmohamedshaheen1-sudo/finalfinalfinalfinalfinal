@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up | Academic Guide</title>
+
+  <!-- CSS - مسار ثابت من /static -->
+  <link rel="stylesheet" href="/static/style/signup.css" />
+</head>
+<body>
+  <!-- زرار العودة للصفحة الرئيسية -->
+  <div class="back-arrow" onclick="window.location.href='/'">Back</div>
+
+  <div class="signup-container">
+    <!-- University Logo -->
+    <div class="logo">
+      <!-- الصورة من static/image -->
+      <img src="/static/image/new-logo.png" alt="Delta University Logo" />
+    </div>
+
+    <h2>Create Account</h2>
+    <p>Join us and start your academic journey today.</p>
+
+    <!-- Sign-up Form -->
+    <form id="signupForm">
+      <div class="input-group">
+        <label for="idNumber">ID Number</label>
+        <input type="text" id="idNumber" placeholder="Enter your ID number" required />
+        <div id="idError" style="color: #e74c3c; font-size: 14px; margin-top: 4px; display: none;"></div>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="••••••••" required />
+        <div id="passwordError" style="color: #e74c3c; font-size: 14px; margin-top: 4px; display: none;"></div>
+      </div>
+
+      <button type="submit" class="submit-btn">Sign Up</button>
+    </form>
+
+    <!-- رسالة النتيجة -->
+    <div id="signupMessage" style="margin-top: 15px; text-align: center; min-height: 24px; font-weight: bold;"></div>
+
+    <!-- رابط تسجيل الدخول -->
+    <div class="toggle-link">
+      Already have an account? <a href="/login">Log In</a>
+    </div>
+  </div>
+
+  <!-- JavaScript - مسار ثابت -->
+  <script src="/static/scripts/signup.js"></script>
+</body>
+</html>
